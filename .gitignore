@@ -37,6 +37,4 @@ bun.lockb
 # Temporary files
 tmp/
 temp/
-
-
 config.bat
